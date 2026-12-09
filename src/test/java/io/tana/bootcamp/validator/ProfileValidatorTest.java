@@ -48,4 +48,9 @@ class ProfileValidatorTest {
     void returnNotSetWhenNotificationsIsMissing(){
         assertEquals("not set", ProfileValidator.notificationLabel(withoutNotifications));
     }
+
+    @Test
+    void returnNotWhenSettingsIsMissing(){
+        assertEquals("not set", ProfileValidator.notificationLabel(withoutSettings));
+    }
 }
